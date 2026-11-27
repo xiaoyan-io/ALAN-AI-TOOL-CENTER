@@ -1,0 +1,6 @@
+{
+  "name": "ALAN AI TOOL CENTER · WIN_CROWN 21柱位钢结构3D拼装预览",
+  "description": "ALAN AI TOOL CENTER 个人工具平台及 WIN_CROWN 21柱位钢结构3D拼装预览、动态BOM统计与实测偏差预警工作台。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
